@@ -189,15 +189,20 @@ def calculate_signal():
         else:
             trend = "Neutral"
 
-message = (
-    f"XAUUSD {direction}\n\n"
-    f"Entry: {entry:.2f}\n"
-    f"Stop Loss: {sl:.2f}\n"
-    f"TP1: {tp1:.2f}\n"
-    f"TP2: {tp2:.2f}\n\n"
-    f"Timeframe: M5\n"
-    f"Strategy: MA 9/21 Crossover"
-)
+    message = (
+        f"XAUUSD {direction}\n\n"
+        f"Entry: {entry:.2f}\n"
+        f"Stop Loss: {sl:.2f}\n"
+        f"TP1: {tp1:.2f}\n"
+        f"TP2: {tp2:.2f}\n\n"
+        f"Timeframe: M5\n"
+        f"Strategy: MA 9/21 Crossover"
+    )
+
+    return {
+        "id": signal_id,
+        "message": message
+    }, sha
 
     return {
         "id": signal_id,
