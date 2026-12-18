@@ -189,21 +189,15 @@ def calculate_signal():
         else:
             trend = "Neutral"
 
-    message = (
-        f"🟡 XAUUSD {direction}\n\n"
-        f"📍 Entry: {entry:.2f}\n"
-        f"🛑 Stop Loss: {sl:.2f}\n"
-        f"🎯 TP1: {tp1:.2f}\n"
-        f"🎯 TP2: {tp2:.2f}\n"
-        f"🎯 TP3: {tp3:.2f}\n\n"
-        f"⏱️ Timeframe: M5 + M15\n"
-        f"📈 Strategy: MA 9/21 Crossover\n"
-        f"📊 M15 Trend: {trend}\n"
-        f"💪 Setup score: {score}/100\n\n"
-        f"⚠️ Score is not a win probability. "
-        f"GC=F futures prices may differ from broker XAUUSD. "
-        f"Verify prices before trading."
-    )
+message = (
+    f"XAUUSD {direction}\n\n"
+    f"Entry: {entry:.2f}\n"
+    f"Stop Loss: {sl:.2f}\n"
+    f"TP1: {tp1:.2f}\n"
+    f"TP2: {tp2:.2f}\n\n"
+    f"Timeframe: M5\n"
+    f"Strategy: MA 9/21 Crossover"
+)
 
     return {
         "id": signal_id,
